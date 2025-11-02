@@ -1,9 +1,3 @@
-/*
- * usart.h
- *
- *  Created on: Apr 5, 2025
- *      Author: danba
- */
 
 #ifndef INC_USART_H_
 #define INC_USART_H_
@@ -28,3 +22,4 @@ int __io_putchar(int ch);
 
 
 #endif /* INC_USART_H_ */
+
