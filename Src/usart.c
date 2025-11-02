@@ -1,9 +1,3 @@
-/*
- * usart.c
- *
- *  Created on: Apr 5, 2025
- *      Author: danba
- */
 
 #include "usart.h"
 #include <stdio.h>
@@ -44,3 +38,4 @@ void usart_init(void)
     USART_NAME->CR1 = USART_TE_EN;
     USART_NAME->CR1 |= USART_EN;
 }
+
